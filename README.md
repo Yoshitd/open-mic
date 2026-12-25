@@ -45,3 +45,7 @@ Then open http://localhost:8000. You see a preview with sample data. The Mac fea
 - Look: the [Cutaway design system](https://github.com/Yoshitd/cutaway-design-system).
 - Microphone picture: made with an AI image tool.
 - Speech: [whisper.cpp](https://github.com/ggml-org/whisper.cpp). It is installed separately and is not part of this repo.
+
+## Licence
+
+MIT. See `LICENSE`. The fonts keep their own licence. See `ds/fonts/LICENSES.txt`.
